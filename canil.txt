@@ -3,3 +3,8 @@ nome: omega===raça: viralata
 nome: bela===raça: chiwawa
 nome: blaster===raça: pitbull
 nome: romulo===raça: remo
+nome: max === raça: jordan
+nome: omar === raça: adidas
+nome: pedro === raça: nike
+nome: pablo === raça: globo
+nome: trump === raça: epstein
