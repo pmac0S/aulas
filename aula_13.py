@@ -62,6 +62,7 @@ print(again.count("e")) # seleciona um caractere para quantas vezes ele se repet
 
 # uma função tipo string muito usada será:
 # .sprip(): ela remove espaços em branco de tudo
+# .spllit(): ela separa as palavras (delimita cada uma das palavras)
 frase="eu sou um banana"
 nova = frase.split()
 print(nova)
