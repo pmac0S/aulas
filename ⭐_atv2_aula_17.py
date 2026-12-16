@@ -19,16 +19,9 @@ for i in range(quantidade):
     idades.append(idade)
 
 arquivo = open("nomes.txt", "w", encoding="utf-8")
-
 arquivo.write(f"Há {quantidade} pessoas cadastradas.\n")
 
 for i in range(quantidade):
     arquivo.write(f"Nome: {nomes[i]} {sobrenomes[i]} Idade: {idades[i]}\n")
-
-arquivo.close()
-
-arquivo = open("nomes.txt", "r", encoding="utf-8")
-
-print(arquivo.read())
 
 arquivo.close()
