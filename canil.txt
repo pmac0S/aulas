@@ -1,0 +1,5 @@
+nome: max===raça: bulldog
+nome: omega===raça: viralata
+nome: bela===raça: chiwawa
+nome: blaster===raça: pitbull
+nome: romulo===raça: remo
