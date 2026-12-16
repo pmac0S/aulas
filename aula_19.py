@@ -18,3 +18,9 @@ try:
     print(f"idade:{idade}")
 except ValueError:
     print("Por favor, digite um número válido.")
+
+# tratamento de erro:
+# except ValueError, erro de valores
+# except NameError, erro de nomes
+# except ZeroDivisionError, divisão por zero
+# except FileNotFoundError, arquivo não encontrado
